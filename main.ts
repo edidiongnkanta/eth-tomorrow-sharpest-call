@@ -8,6 +8,6 @@ if (!/^[^\r\n]{1,240}$/.test(entry)) {
   throw new Error("Entry must be a single line of 1 to 240 characters.");
 }
 
-const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+const outputDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outputDir, { recursive: true });
 writeFileSync(join(outputDir, "entry.txt"), `${entry}\n`, "utf8");

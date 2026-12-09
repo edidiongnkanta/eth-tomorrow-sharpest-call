@@ -2,7 +2,7 @@ const { mkdirSync, writeFileSync } = require("node:fs");
 const { join } = require("node:path");
 
 const entry =
-  "ETH rebounds tomorrow toward $1,470 as dip-buyers respond to washed-out RSI after a 32% monthly slide; a daily close below $1,390 invalidates the call.";
+  "ETH rebounds tomorrow to reclaim $1,470 as washed-out RSI after a 32% monthly slide fuels an oversold mean-reversion bid; a daily close below $1,390 invalidates the call.";
 
 if (!/^[^\r\n]{1,240}$/.test(entry)) {
   throw new Error("Entry must be a single line of 1 to 240 characters.");
